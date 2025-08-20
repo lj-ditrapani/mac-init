@@ -31,3 +31,15 @@ desktop and dock
 
 control center
 - auto hide menu bar
+
+displays
+- use medium text size
+
+
+Docker
+------
+
+
+```
+brew services start colima
+```

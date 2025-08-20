@@ -1,11 +1,3 @@
-vscode - setup
-
-dotfiles
-- link
-- automate
-- add to mac-setup.sh
-
-update repos
+put on github
 - dotfiles
-
-- screen flicker
+- this one
