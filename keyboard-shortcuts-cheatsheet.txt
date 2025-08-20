@@ -1,0 +1,40 @@
+alt is option
+gui is command
+ctr is ctr
+
+command is used like ctr is on linux for app stuff
+copy/paste/browser nav/tabs
+ctr is used in the terminal as it is in linux
+
+Go to next window
+- command + tab
+Tile windows:
+alt + mouse move window to snap
+
+mission control:
+ctrl + up   enter mc
+ctrl + left/right nav desktops
+ctrl + up   exit mc
+esc         exit mc
+
+kitty tabs
+ctr + shift +
+t   new
+q   quit
+left/right
+
+kitty windows
+ctr + shift +
+enter   new
+W       close
+]       next
+[       previous
+L       cycle layout
+R       resize
+
+firefox
+navigate back/forward
+command + arrow
+
+Use pbcopy instead of wl-copy/xsel
+Use mission control / cmd+tab for sway/i3
