@@ -38,3 +38,6 @@ command + arrow
 
 Use pbcopy instead of wl-copy/xsel
 Use mission control / cmd+tab for sway/i3
+
+vscode
+cmd + p     file quick open
