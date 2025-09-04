@@ -1,0 +1,2 @@
+- install vim plugin
+- set auto-save
