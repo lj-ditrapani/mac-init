@@ -35,6 +35,11 @@ control center
 displays
 - use medium text size
 
+keyboard -> keyboard shortcuts -> mission control
+- use ctr + cmd for all mission control shortcuts
+- arrow keys + 123
+
+
 
 Docker
 ------

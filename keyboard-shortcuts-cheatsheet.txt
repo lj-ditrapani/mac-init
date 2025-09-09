@@ -11,10 +11,11 @@ Go to next window
 Tile windows:
 alt + mouse move window to snap
 
-mission control:
-ctrl + up   enter mc
-ctrl + left/right nav desktops
-ctrl + up   exit mc
+mission control (default is ctr; change to ctr + cmd):
+ctrl + cmd +
+up   enter mc
+left/right nav desktops
+up   exit mc
 esc         exit mc
 
 kitty tabs
