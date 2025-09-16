@@ -39,6 +39,8 @@ keyboard -> keyboard shortcuts -> mission control
 - use ctr + cmd for all mission control shortcuts
 - arrow keys + 123
 
+mouse -> scroll speed -> fast
+
 
 
 Docker
