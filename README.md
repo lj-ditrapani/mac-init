@@ -38,6 +38,8 @@ displays
 keyboard -> keyboard shortcuts -> mission control
 - use ctr + cmd for all mission control shortcuts
 - arrow keys + 123
+keyboard -> keyboard shortcuts -> screenshots
+- disable cmd + shift shortcuts
 
 mouse -> scroll speed -> fast
 
