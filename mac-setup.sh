@@ -1,6 +1,9 @@
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-brew install pass zsh git curl zip unzip neovim ripgrep fd gnupg pwgen bvi nvm pyenv pinentry-mac zsh-completions docker docker-compose docker-credential-helper colima
-brew install --cask kitty firefox visual-studio-code utm karabiner-elements nikitabobko/tap/aerospace
+brew install pass zsh git curl zip unzip neovim ripgrep fd gnupg pwgen \
+    bvi nvm pyenv pinentry-mac zsh-completions docker docker-compose \
+    docker-credential-helper colima fontconfig
+brew install --cask kitty firefox visual-studio-code utm karabiner-elements \
+    nikitabobko/tap/aerospace font-spleen terminus-font alacritty
 mkdir ~/.nvm
 chmod go-w "$HOMEBREW_PREFIX/share"
 chmod -R go-w "$HOMEBREW_PREFIX/share/zsh"
