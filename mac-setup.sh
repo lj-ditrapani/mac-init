@@ -2,8 +2,21 @@
 brew install pass zsh git curl zip unzip neovim ripgrep fd gnupg pwgen \
     bvi nvm pyenv pinentry-mac zsh-completions docker docker-compose \
     docker-credential-helper colima fontconfig
-brew install --cask kitty firefox visual-studio-code utm karabiner-elements \
-    nikitabobko/tap/aerospace font-spleen terminus-font alacritty
+brew install --cask \
+    kitty \
+    alacritty \
+    firefox \
+    visual-studio-code \
+    nikitabobko/tap/aerospace \
+    utm \
+    karabiner-elements \
+    font-spleen \
+    terminus-font \
+    font-fira-code-nerd-font \
+    font-jetbrains-mono \
+    font-jetbrains-mono-nerd-font \
+    font-source-code-pro \
+    font-dejavu-sans-mono-nerd-font
 mkdir ~/.nvm
 chmod go-w "$HOMEBREW_PREFIX/share"
 chmod -R go-w "$HOMEBREW_PREFIX/share/zsh"
