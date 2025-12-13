@@ -17,6 +17,7 @@ brew install \
   bat \
   bvi \
   fnm \
+  uv \
   pinentry-mac \
   zsh-completions \
   docker \
@@ -26,7 +27,7 @@ brew install \
   fontconfig \
   nushell \
   typst \
-  rust-analyzer \
+  rust-analyzer
 
 brew install --cask \
   kitty \
@@ -44,7 +45,7 @@ brew install --cask \
   font-source-code-pro \
   font-dejavu-sans-mono-nerd-font \
   cursor \
-  cursor-cli \
+  cursor-cli
 
 chmod go-w "$HOMEBREW_PREFIX/share"
 
