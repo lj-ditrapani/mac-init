@@ -1,9 +1,34 @@
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-brew install pass zsh git curl zip unzip neovim ripgrep fd gnupg pwgen \
-    bvi nvm pyenv pinentry-mac zsh-completions docker docker-compose \
-    docker-credential-helper colima fontconfig \
-    fish fzf bat nushell fnm typst rust-analyzer \
+brew install \
+    pass \
+    zsh \
+    git \
+    curl \
+    zip \
+    unzip \
+    neovim \
+    ripgrep \
+    fd \
+    gnupg \
+    pwgen \
+    bvi \
+    nvm \
+    pyenv \
+    pinentry-mac \
+    zsh-completions \
+    docker \
+    docker-compose \
+    docker-credential-helper \
+    colima \
+    fontconfig \
+    fish \
+    fzf \
+    bat \
+    nushell \
+    fnm \
+    typst \
+    rust-analyzer \
 
 brew install --cask \
     kitty \
