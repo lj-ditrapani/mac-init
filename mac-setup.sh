@@ -1,52 +1,52 @@
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 brew install \
-    pass \
-    zsh \
-    git \
-    curl \
-    zip \
-    unzip \
-    neovim \
-    ripgrep \
-    fd \
-    gnupg \
-    pwgen \
-    bvi \
-    nvm \
-    pyenv \
-    pinentry-mac \
-    zsh-completions \
-    docker \
-    docker-compose \
-    docker-credential-helper \
-    colima \
-    fontconfig \
-    fish \
-    fzf \
-    bat \
-    nushell \
-    fnm \
-    typst \
-    rust-analyzer \
+  pass \
+  zsh \
+  git \
+  curl \
+  zip \
+  unzip \
+  neovim \
+  ripgrep \
+  fd \
+  gnupg \
+  pwgen \
+  bvi \
+  nvm \
+  pyenv \
+  pinentry-mac \
+  zsh-completions \
+  docker \
+  docker-compose \
+  docker-credential-helper \
+  colima \
+  fontconfig \
+  fish \
+  fzf \
+  bat \
+  nushell \
+  fnm \
+  typst \
+  rust-analyzer
 
 brew install --cask \
-    kitty \
-    alacritty \
-    firefox \
-    visual-studio-code \
-    nikitabobko/tap/aerospace \
-    utm \
-    karabiner-elements \
-    font-spleen \
-    terminus-font \
-    font-fira-code-nerd-font \
-    font-jetbrains-mono \
-    font-jetbrains-mono-nerd-font \
-    font-source-code-pro \
-    font-dejavu-sans-mono-nerd-font \
-    cursor \
-    cursor-cli \
+  kitty \
+  alacritty \
+  firefox \
+  visual-studio-code \
+  nikitabobko/tap/aerospace \
+  utm \
+  karabiner-elements \
+  font-spleen \
+  terminus-font \
+  font-fira-code-nerd-font \
+  font-jetbrains-mono \
+  font-jetbrains-mono-nerd-font \
+  font-source-code-pro \
+  font-dejavu-sans-mono-nerd-font \
+  cursor \
+  cursor-cli
 
 chmod go-w "$HOMEBREW_PREFIX/share"
 
