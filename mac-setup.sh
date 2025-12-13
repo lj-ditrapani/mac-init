@@ -2,6 +2,7 @@
 
 brew install \
   pass \
+  fish \
   zsh \
   git \
   curl \
@@ -9,12 +10,13 @@ brew install \
   unzip \
   neovim \
   ripgrep \
-  fd \
   gnupg \
   pwgen \
+  fd \
+  fzf \
+  bat \
   bvi \
-  nvm \
-  pyenv \
+  fnm \
   pinentry-mac \
   zsh-completions \
   docker \
@@ -22,13 +24,9 @@ brew install \
   docker-credential-helper \
   colima \
   fontconfig \
-  fish \
-  fzf \
-  bat \
   nushell \
-  fnm \
   typst \
-  rust-analyzer
+  rust-analyzer \
 
 brew install --cask \
   kitty \
@@ -46,7 +44,7 @@ brew install --cask \
   font-source-code-pro \
   font-dejavu-sans-mono-nerd-font \
   cursor \
-  cursor-cli
+  cursor-cli \
 
 chmod go-w "$HOMEBREW_PREFIX/share"
 
